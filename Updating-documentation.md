@@ -12,7 +12,7 @@ Clone a new copy of the repository and check out the gh-pages branch.
 ```
 git clone git@github.com:usgs/eaarl-py.git doc
 cd doc
-git checkout -t gh-pages
+git checkout -t origin/gh-pages
 ```
 
 Replace the documentation with the copy you just built.
